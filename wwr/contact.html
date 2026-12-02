@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact Whitewater Rafting to ask questions about our river trips, reservations, and services. Find our contact information and send our team a message.">
+    <meta name="author" content="Seth Waters">
+    <link rel="stylesheet" href="styles/rafting.css">
+    <title>Contact Us | Whitewater Rafting</title>
+</head>
+
+<body>
+    <header class="header-layout">
+        <img src="images/crossed-oars.png" alt="Rafting company logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-main">
+        <h1>Contact Us</h1>
+        <p class="contact-intro">Have a question about one of our trips? We would love to hear from you. Reach out to our team or send us a message using the form below.</p>
+
+        <section class="contact-information">
+            <div class="company-details">
+                <h2>Our Information</h2>
+                <p><strong>Address:</strong> 123 River Road, Idaho Falls, ID 83402</p>
+                <p><strong>Phone:</strong> <a href="tel:+12085550142">(208) 555-0142</a></p>
+                <p><strong>Email:</strong> <a href="mailto:info@whitewaterrafting.example">info@whitewaterrafting.example</a></p>
+                <p>Our team is happy to help with reservations, trip information, and any other questions.</p>
+            </div>
+            <div class="map">
+                <iframe title="Map showing the Snake River area in Idaho" src="https://www.google.com/maps?q=Snake%20River%2C%20Idaho&output=embed" width="100%" height="250" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <section class="employee-section">
+            <h2>Meet Our Team</h2>
+            <div class="employee-profiles">
+                <figure>
+                    <img src="images/employee1.jpg" alt="Whitewater rafting guide">
+                    <figcaption>Jordan Smith — Head Rafting Guide</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee2.jpg" alt="Customer service team member">
+                    <figcaption>Emily Johnson — Customer Service Manager</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee3.jpg" alt="Rafting trip coordinator">
+                    <figcaption>Michael Davis — Trip Coordinator</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="contact-form-section">
+            <h2>Send Us a Message</h2>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Your Contact Information</legend>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>What is your message about?</legend>
+                    <label class="radio-option" for="general">
+                        <input type="radio" id="general" name="purpose" value="general-inquiry" required>
+                        General Inquiry
+                    </label>
+                    <label class="radio-option" for="reservation">
+                        <input type="radio" id="reservation" name="purpose" value="reservation-question">
+                        Reservation Question
+                    </label>
+                    <label class="radio-option" for="suggestion">
+                        <input type="radio" id="suggestion" name="purpose" value="website-suggestion">
+                        Website Suggestion
+                    </label>
+                </fieldset>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+
+                <label class="subscribe-option" for="subscribe">
+                    <input type="checkbox" id="subscribe" name="subscribe" value="yes">
+                    Please subscribe me to the monthly newsletter
+                </label>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Whitewater Rafting Seth Waters</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook-logo.png" alt="Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin-logo.png" alt="LinkedIn">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram-logo.png" alt="Instagram">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
